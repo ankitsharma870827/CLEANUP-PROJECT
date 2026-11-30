@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cleanup Drives - Clean Together</title>
+    <link rel="stylesheet" href="page2.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="drives">
+<header class="navbar">
+    <div class="logo">
+        <img src="leaf.jpg" alt="Leaf" class="brand-leaf">
+        <div><h2>Clean Together</h2><small>Cleaner Communities Greener Tomorrow</small></div>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="page2.html">Cleanup Drives</a>
+        <a href="rsvp.html">RSVP</a>
+        <a href="safetyguidelines.html">Safety Guidelines</a>
+        <a href="page4.html">About Us</a>
+    </nav>
+    <a class="btn join" href="rsvp.html#register">Join Us</a>
+</header>
+
+<main id="drives">
+    <div class="banner"><h1>Cleanup Drives</h1><p>Find cleanup events near you!</p></div>
+    <!-- Search by location -->
+    <form id="searchForm" class="search">
+        <input id="locationInput" type="search" placeholder="Search by location" aria-label="Location">
+        <button type="submit" class="btn">Search</button>
+    </form>
+    <div class="drive-layout">
+        <div class="events">
+            <p id="noResults" role="status" hidden>No listed cleanup drives found at this location.</p>
+            <article class="card" data-location="central park lpu lovely professional university phagwara jalandhar punjab india">
+                <div>
+                    <h2>Central Park Cleanup Drive</h2>
+                    <p>📅 Date: 29 November 2026</p>
+                    <p>📍 Location: Central Park, LPU</p>
+                    <p>📌 Meeting Point: Main Gate</p>
+                    <p>👥 Required Volunteers: 50</p><p>Available Slots: 32 / 50</p>
+                    <a class="btn" href="rsvp.html?drive=central#register">Register Now</a>
+                </div>
+                <img src="https://eduvow.com/images/college/53_lovely-professional-university-lpu-punjab-2.jpg" alt="Lovely Professional University">
+            </article>
+            <article class="card" data-location="lpu campus green campus lovely professional university phagwara jalandhar punjab india">
+                <div>
+                    <h2>Green Campus Drive</h2>
+                    <p>📅 Date: 7 December 2026</p>
+                    <p>📍 Location: LPU Campus</p>
+                    <p>📌 Meeting Point: Student Center</p>
+                    <p>👥 Required Volunteers: 30</p><p>Available Slots: 18 / 30</p>
+                    <a class="btn" href="rsvp.html?drive=green#register">Register Now</a>
+                </div>
+                <img src="https://www.lpu.in/lpu-assets/images/about-lpu/infrastructure/small/campus.webp" alt="LPU Green Campus">
+            </article>
+        </div>
+        <aside class="map">
+            <h2>📍 Drive Location</h2>
+            <iframe id="driveMap" title="Location map" loading="lazy"
+                src="https://maps.google.com/maps?q=Lovely%20Professional%20University%2C%20Phagwara%2C%20Punjab&z=15&output=embed"></iframe>
+        </aside>
+    </div>
+    <footer>Together we can make our community cleaner!</footer>
+</main>
+</body>
+</html>
