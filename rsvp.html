@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RSVP - Clean Together</title>
+    <link rel="stylesheet" href="rsvp.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="volunteer">
+<header class="navbar">
+    <div class="logo">
+        <img src="leaf.jpg" alt="Leaf" class="brand-leaf">
+        <div><h2>Clean Together</h2><small>Cleaner Communities Greener Tomorrow</small></div>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="page2.html">Cleanup Drives</a>
+        <a href="rsvp.html">RSVP</a>
+        <a href="safetyguidelines.html">Safety Guidelines</a>
+        <a href="page4.html">About Us</a>
+    </nav>
+    <a class="btn join" href="rsvp.html#register">Join Us</a>
+</header>
+
+<main id="volunteer">
+    <div class="volunteer-hero">
+        <div><strong>CLEANER COMMUNITIES. GREENER TOMORROW</strong>
+            <h1>Be the Change<br>Join the Clean-up!</h1>
+            <p>Your community needs you! Sign up today and help us build a cleaner, greener world.</p>
+            <a href="#register" class="btn">Join as a Volunteer</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1618477461853-cf6ed80faba5" alt="People cleaning the environment">
+    </div>
+    <div class="rsvp-layout">
+        <div class="benefits">
+            <h2>Volunteer RSVP</h2>
+            <p>Fill in your details to reserve your place in an upcoming community cleanup drive.</p>
+            <div class="benefit">
+                <img src="https://images.unsplash.com/photo-1448375240586-882707db888b" alt="Green public space">
+                <div><h3>Keep Public Spaces Clean</h3><p>Help make parks and streets cleaner.</p></div>
+            </div>
+            <div class="benefit">
+                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05" alt="Green environment">
+                <div><h3>Protect the Environment</h3><p>Reduce waste and support a greener planet.</p></div>
+            </div>
+            <div class="benefit">
+                <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" alt="Green heart">
+                <div><h3>Build a Strong Community</h3><p>Work together and make a positive impact.</p></div>
+            </div>
+            <p class="quote">“Environment is no one's property to destroy; it's everyone's responsibility to protect!”</p>
+        </div>
+        <div class="form-box" id="register">
+            <h2>Register Now</h2><p>Fields marked * are required.</p>
+            <form id="registrationForm">
+                <label for="fullname">Full Name*</label>
+                <input id="fullname" name="fullname" placeholder="Enter your full name" required>
+                <label for="email">Email Address*</label>
+                <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                <label for="phone">Phone Number*</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                <label for="drive">Choose a cleanup drive*</label>
+                <select id="drive" name="drive" required>
+                    <option value="">Select a drive</option>
+                    <option value="central">Central Park Cleanup Drive</option>
+                    <option value="green">Green Campus Drive</option>
+                    <option>Park Cleanup</option><option>Street Cleanup</option>
+                    <option>Beach Cleanup</option><option>Community Cleanup</option>
+                </select>
+                <label for="date">Preferred Date*</label>
+                <input type="date" id="date" name="date" required>
+                <label for="participants">Participants</label>
+                <select id="participants" name="participants">
+                    <option>1 Person</option><option>2 People</option><option>3 People</option>
+                    <option>4 People</option><option>5 People</option>
+                </select>
+                <fieldset><legend>How would you like to help?</legend>
+                    <label><input type="checkbox" name="help" value="Waste Collection"> Waste Collection</label>
+                    <label><input type="checkbox" name="help" value="Awareness"> Awareness</label>
+                    <label><input type="checkbox" name="help" value="Plantation"> Plantation</label>
+                </fieldset>
+                <label for="message">Additional Message</label>
+                <textarea id="message" name="message" placeholder="Write a message (optional)"></textarea>
+                <button type="submit" class="btn">Register Now</button>
+                <p id="success" role="status" hidden>✅ Registration Successful! Thank you for volunteering. (Demo only)</p>
+            </form>
+        </div>
+    </div>
+    <footer><h2>Clean Together</h2><p>Cleaner spaces. Healthier Communities.</p>© 2026 Clean Together | All Rights Reserved</footer>
+</main>
+</body>
+</html>
