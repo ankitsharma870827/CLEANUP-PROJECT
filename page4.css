@@ -1,33 +1,149 @@
-/* Common styling */
-* { box-sizing: border-box; }
-body { margin: 0; font-family: Arial, sans-serif; color: #174b31; background: #f5faf5; }
-[hidden] { display: none !important; }
-h1 { font-size: clamp(32px, 5vw, 50px); margin: 15px 0; }
-h2, h3 { margin: 0 0 10px; }
-p { line-height: 1.6; }
-.navbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 15px 30px; background: white; flex-wrap: wrap; }
-.logo { display: flex; gap: 10px; align-items: center; }
-.logo h2 { margin: 0; color: #176b4d; font-size: 22px; }
-.logo small { color: #5f7068; }
-.brand-leaf { width: 50px; height: 50px; object-fit: contain; }
-body.volunteer .brand-leaf, body.safety .brand-leaf, body.drives .brand-leaf { display: none; }
-nav { display: flex; flex-wrap: wrap; gap: 18px; }
-nav a { color: #176b4d; text-decoration: none; }
-nav a:hover { text-decoration: underline; }
-.btn { display: inline-block; padding: 12px 20px; background: #078449; color: white; border: 0; border-radius: 6px; text-decoration: none; font: inherit; cursor: pointer; }
-.btn:hover { background: #056638; }
-.btn.light { background: white; color: #176b4d; border: 1px solid #176b4d; }
-.banner { text-align: center; background: #d9f2df; padding: 28px 15px; }
-footer { padding: 22px; text-align: center; background: #d9f2df; color: #064e3b; }
-@media (max-width: 700px) {
-    .navbar { justify-content: center; padding: 15px; }
-    nav { justify-content: center; gap: 12px; }
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-/* About page */
-.about-hero { min-height: calc(100vh - 85px); padding: 65px 5%; color: white; background: linear-gradient(90deg, #081914ed, #0819141a), url('backgroundimg.png') center/cover; }
-.about-hero h1 span, .mission { color: #a3e16d; }
-.about-hero > p { max-width: 680px; font-size: 18px; }
-.stats { display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-around; margin-top: 40px; padding: 22px; background: white; color: #176b4d; border-radius: 8px; text-align: center; }
-.stats img { width: 40px; height: 40px; object-fit: contain; }
-.stats p { margin: 0; color: #333; }
+body{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    
+    background-image: 
+    linear-gradient(
+        90deg,
+            rgba(8, 25, 20, 0.96) 0%,
+            rgba(8, 25, 20, 0.78) 38%,
+            rgba(8, 25, 20, 0.10) 100%
+    ),
+            url(backgroundimg.png);
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background-color: #FFFFFF;
+   position: absolute;
+   top: 0;
+   left: 0;
+   right: 0;
+    
+    padding:15px 30px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap:10px
+}
+.logo img{
+    width:50px;
+    height:54px;
+    object-fit: contain;
+}
+.logo h2{
+    margin: 0;
+    font-size: 22px;
+    color: #176B4D;
+}
+.logo p{
+    margin:3px 0 0;
+    font-size: 11px;
+    color: #5F7068;
+}
+.links{
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    color:#20312A
+}
+.links a{
+    color: green;
+    text-decoration: none;
+
+}
+.btn{
+    
+   color: white;
+   background-color: #006341;
+   font-size: medium;
+   border-color:white;
+   
+   border-radius: 7px;
+   padding: 3px 3px 4px 4px ;
+   box-sizing: inherit;}
+.hero-section{
+    margin-top: 150px;
+    margin-left: 30px;
+    
+}  
+
+.herocontent{
+    padding-left: 40px;
+    color: white;
+    max-width: 780px;
+    z-index: 2;
+    position: relative;
+}
+.btn1{
+    padding: 10px;
+    border-radius: 5px;
+    box-sizing: 40px;
+    
+    color: #7BC143;
+    background-color:grey;
+   
+    font-size:large;
+}
+h1{
+    font-size: 50px;
+    
+}
+.h1{
+    color:#7BC143;
+}
+p{ 
+    line-height: 1.7;
+    max-width: 680px;
+    color: #FFFFFF;
+}
+.icon{
+    height: 25px;
+    width: auto;
+}
+.division{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 100px;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    width: 153%;
+    
+    left:2.5%;
+    
+}
+h2{
+    color: green;
+}
+h4{
+    font-size: 15px;
+    color: black;
+}
+.column{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
